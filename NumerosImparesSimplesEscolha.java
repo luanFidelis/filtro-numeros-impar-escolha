@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class NumerosImparesSimplesEscolja {
+public class NumerosImparesSimplesEscolha {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
@@ -23,4 +23,5 @@ public class NumerosImparesSimplesEscolja {
 
         scanner.close();
     }
+
 }
